@@ -80,7 +80,7 @@ For HDMI, use a parallel-RGB transmitter chip (ADV7511/ADV7513 class), or TMDS s
 ## References
 
 NeXT published hardware documentation for NeXTbus boards:
-- NeXTbus Specification (N6010), NBIC Specification (N6011), NeXTbus Development Kit guide with errata (N6024), NBIC reference schematics, and NeXTdimension schematics. Links and design notes: [docs/SUMMARY.md](docs/SUMMARY.md). Source: archive.org mirror of nextcomputers.org NeXTfiles, https://archive.org/details/nextcomputers.org_NeXTFiles_Archive_20260528
+- NeXTbus Specification (N6010), NBIC Specification (N6011), NeXTbus Development Kit guide with errata (N6024), NBIC reference schematics, and NeXTdimension schematics. Links and design notes: [docs/SUMMARY.md](docs/SUMMARY.md). Full cited extractions, one file per source: [docs/specs/](docs/specs/README.md). Source: archive.org mirror of nextcomputers.org NeXTfiles, https://archive.org/details/nextcomputers.org_NeXTFiles_Archive_20260528
 - NeXTbus Development Kit (manual, BusProbe app, prototype board): http://www.nextcomputers.org/forums/index.php?topic=5.0
 - Writing loadable kernel servers for NeXTbus boards (slots, address spaces, NBIC registers, interrupts): https://www.nextop.de/NeXTstep_3.3_Developer_Documentation/OperatingSystem/Part2_WritingLKSs/07_NeXTbus/NeXTbus.htmld/index.html
 - NeXT hardware docs archive: http://www.nextcomputers.org/NeXTfiles/Docs/Hardware/
