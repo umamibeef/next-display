@@ -2,6 +2,8 @@
 
 Every fact below cites its source document, the PDF page (as counted by a PDF viewer), the printed page number, and the section. The PDFs are not stored in this repo. They are linked from the archive.org mirror of nextcomputers.org's NeXTfiles (snapshot 2026-05-28).
 
+This is the short version. The full extraction of each document, one file per source, is in [specs/](specs/README.md).
+
 The NeXTbus Specification and Development Kit guide are scans. Their text was read with OCR, so check any number against the cited page before relying on it.
 
 ## Sources
